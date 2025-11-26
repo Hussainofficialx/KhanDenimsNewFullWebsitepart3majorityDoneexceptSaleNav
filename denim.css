@@ -1,0 +1,332 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* MAIN NAVBAR */
+.main-nav {
+   position: fixed;
+    top: 30px;
+    left: 0;
+   width:100%;
+    height:10vh;
+    display: flex;
+   justify-content: space-evenly;
+  
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    font-family: 'Anton', sans-serif;
+    color: beige;
+
+   
+  
+}
+
+/* MENU LIST */
+.main-nav .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* ALL ITEMS ON RIGHT SIDE */
+    align-items: center;
+    gap: 35px;
+
+}
+
+/* EMPTY LI SPACES */
+.main-nav .menu li {
+    width: 60px;   /* gives equal spacing for empty li's */
+    height: 20px; 
+    text-decoration: none;
+    
+}
+
+.de{
+    padding-left: 4px;
+    margin-left: 4px;
+}
+.indexnav1{
+    text-decoration: none;
+        color: beige;
+}
+.indexnav1:hover{
+        transition: 3s;
+    color: #debe0b;
+    text-decoration:underline;
+    cursor: pointer;
+}
+
+.menu li:hover{
+    transition: 3s;
+    color: #debe0b;
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+      
+  
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border: none;
+ 
+   background-color: transparent;
+    border-radius: 4px;
+    outline: none;
+     color:black;
+     
+}
+
+.search-box i {
+    cursor: pointer;
+}
+.SOC{display: flex;
+    align-items: flex-start;
+}
+
+
+.logo1{
+    width:90px;
+    height: 15vh;
+    z-index: 1000;
+    border-radius: 20px;
+   
+}
+
+
+
+.mainboddiv{
+
+background: linear-gradient(to right, #2c718d, #aca59f);
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+
+
+
+}
+
+.denim1{
+   
+    height: 50vh;
+    width: 400px;
+    margin-top: 100px;
+
+
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  transition: 0.3s ease;
+}
+
+.denim1 img {
+    border-radius: 20px;
+  width: 100%;
+  height: 75%;
+  object-fit: cover;
+  transition: 0.35s ease;
+}
+
+
+/* Hover Effects */
+.denim1:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+
+.denim1:hover img {
+  transform: scale(1.06);
+  filter: brightness(1.12) saturate(1.25);
+}
+
+/* Bright glow effect */
+.denim1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, #5be0ff, transparent 40%),
+              radial-gradient(circle at 80% 80%, #7ef5a6, transparent 40%);
+  opacity: 0;
+  transition: 0.35s ease;
+  mix-blend-mode: screen;
+}
+
+.denim1:hover::before {
+  opacity: 0.7;
+}
+.denim1 .card-buttons {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.denim1 .card-buttons button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Buy Now = bright blue */
+.denim1 .buy-btn {
+  background: #9a9ba2;
+  color: #ffffff;
+}
+
+.denim1 .buy-btn:hover {
+  background: #8c99a0;
+  transform: scale(1.06);
+}
+
+/* Add to Cart = light green */
+.denim1 .cart-btn {
+  background: #b1bcba;
+  color: #ffffff;
+}
+
+.denim1 .cart-btn:hover {
+  background: #cdd6d0;
+  transform: scale(1.06);
+}
+.footer {
+    background: #fff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap; /* prevents overlap */
+}
+
+.footer-section h3 {
+    font-size: 16px;
+    color: #0d3b66;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    color: #555;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+/* Newsletter box */
+.newsletter-box {
+    display: flex;
+    margin: 10px 0;
+}
+
+.newsletter-box input {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-right: none;
+    width: 150px;
+}
+
+.newsletter-box button {
+    background: #0d3b66;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Social icons */
+.social-icons span {
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* TOP button */
+.top-btn {
+    margin: 25px auto;
+    width: 70px;
+    background: #0d3b66;
+    color: white;
+    padding: 8px 0;
+    text-align: center;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    border-top: 1px solid #ccc;
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.payments img {
+    width: 45px;
+    margin: 0 5px;
+}
+.denim-intro {
+    height:50vh;
+  width: 100%;
+  padding: 60px 12%;
+  background: linear-gradient(
+    135deg,
+    rgba(20, 25, 35, 0.8),
+    rgba(10, 15, 25, 0.6)
+  ),
+  url('your-denim-background.jpg') center/cover no-repeat;
+
+  color: #f2f2f2;
+  text-align: left;
+  backdrop-filter: blur(4px);
+  padding-top: 120px;
+}
+
+.denim-intro h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  margin-bottom: 5px;
+
+  background: linear-gradient(135deg, #ffffff, #d6d6d6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.denim-intro p {
+  max-width: 650px;
+  line-height: 1.6;
+  font-size: 1.14rem;
+  opacity: 0.92;
+  margin: 0;
+}
+

@@ -1,0 +1,309 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.main-nav {
+   position: fixed;
+    top: 30px;
+    left: 0;
+   width:100%;
+    height:10vh;
+    display: flex;
+   justify-content: space-evenly;
+  
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    font-family: 'Anton', sans-serif;
+    color: beige;
+
+   
+  
+}
+
+/* MENU LIST */
+.main-nav .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* ALL ITEMS ON RIGHT SIDE */
+    align-items: center;
+    gap: 35px;
+
+}
+
+/* EMPTY LI SPACES */
+.main-nav .menu li {
+    width: 60px;   /* gives equal spacing for empty li's */
+    height: 20px; 
+    text-decoration: none;
+    
+}
+
+.de{
+    padding-left: 4px;
+    margin-left: 4px;
+}
+.indexnav1{
+    text-decoration: none;
+        color: beige;
+}
+.indexnav1:hover{
+        transition: 3s;
+    color: #debe0b;
+    text-decoration:underline;
+    cursor: pointer;
+}
+
+.menu li:hover{
+    transition: 3s;
+    color: #debe0b;
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+      
+  
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border: none;
+ 
+   background-color: transparent;
+    border-radius: 4px;
+    outline: none;
+     color:black;
+     
+}
+
+.search-box i {
+    cursor: pointer;
+}
+.SOC{display: flex;
+    align-items: flex-start;
+}
+
+
+.logo1{
+    width:90px;
+    height: 15vh;
+    z-index: 1000;
+    border-radius: 20px;
+   
+}
+
+
+
+
+/* Background image area */
+.hero-section {
+    height: 100vh;
+    background-image: url("https://lscoglobal.scene7.com/is/image/lscoglobal/25_H2_SPM_GDA_OCT-PROD-SPOT_D_SEC-HP-DSKTP?fmt=jpeg&qlt=70&resMode=sharp2&fit=crop,1&op_usm=0.6,0.6,8&wid=2000&hei=1125"); /* change this */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+
+}
+
+
+body{
+    background: #e4e8ec; /* Light grey like faded denim */
+    height: 100vh;
+    width: 100%;
+}
+
+.nav-space{
+    height: 80px; /* Space for your navbar */
+}
+
+.contact-container{
+    display: flex;
+    height: calc(100vh - 80px);
+    width: 100%;
+    padding: 40px 60px;
+    gap: 40px;
+}
+
+/* LEFT SIDE */
+.left-info{
+    flex: 1;
+    padding: 40px;
+    color: #1d1d1d;
+}
+
+.denim-title{
+    font-size: 3rem;
+    font-weight: 800;
+    color: #0e1a2b;
+    letter-spacing: 1px;
+}
+
+.denim-subtitle{
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #3b4a5a;
+}
+
+.denim-points{
+    margin-top: 30px;
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+    color: #2d3a49;
+}
+
+.denim-message{
+    margin-top: 40px;
+    font-size: 1rem;
+    line-height: 1.6rem;
+    color: #2c2c2c;
+}
+
+/* RIGHT SIDE FORM */
+.contact-form{
+    flex: 1;
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0px 4px 30px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #0e1a2b;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label{
+    font-weight: 600;
+    color: #3b4a5a;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #c1c7cf;
+    font-size: 14px;
+    background: #f8f9fa;
+}
+
+textarea{
+    height: 150px;
+    resize: none;
+}
+
+.send-btn{
+    margin-top: 10px;
+    padding: 14px;
+    background: #1a2c3f; /* dark denim */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn:hover{
+    background: #27425f;
+}
+.footer {
+    background: #fff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap; /* prevents overlap */
+}
+
+.footer-section h3 {
+    font-size: 16px;
+    color: #0d3b66;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    color: #555;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+/* Newsletter box */
+.newsletter-box {
+    display: flex;
+    margin: 10px 0;
+}
+
+.newsletter-box input {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-right: none;
+    width: 150px;
+}
+
+.newsletter-box button {
+    background: #0d3b66;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Social icons */
+.social-icons span {
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* TOP button */
+.top-btn {
+    margin: 25px auto;
+    width: 70px;
+    background: #0d3b66;
+    color: white;
+    padding: 8px 0;
+    text-align: center;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    border-top: 1px solid #ccc;
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.payments img {
+    width: 45px;
+    margin: 0 5px;
+}

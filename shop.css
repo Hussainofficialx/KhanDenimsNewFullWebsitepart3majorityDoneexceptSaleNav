@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #e6e9ec;
+}
+
+/* SPACE FOR NAVBAR */
+.main-nav {
+   position: fixed;
+    top: 30px;
+    left: 0;
+   width:100%;
+    height:10vh;
+    display: flex;
+   justify-content: space-evenly;
+  
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    font-family: 'Anton', sans-serif;
+    color: beige;
+
+   
+  
+}
+
+/* MENU LIST */
+.main-nav .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* ALL ITEMS ON RIGHT SIDE */
+    align-items: center;
+    gap: 35px;
+
+}
+
+/* EMPTY LI SPACES */
+.main-nav .menu li {
+    width: 60px;   /* gives equal spacing for empty li's */
+    height: 20px; 
+    text-decoration: none;
+    
+}
+
+.de{
+    padding-left: 4px;
+    margin-left: 4px;
+}
+.indexnav1{
+    text-decoration: none;
+        color: beige;
+}
+.indexnav1:hover{
+        transition: 3s;
+    color: #debe0b;
+    text-decoration:underline;
+    cursor: pointer;
+}
+
+.menu li:hover{
+    transition: 3s;
+    color: #debe0b;
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+      
+  
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border: none;
+ 
+   background-color: transparent;
+    border-radius: 4px;
+    outline: none;
+     color:black;
+     
+}
+
+.search-box i {
+    cursor: pointer;
+}
+.SOC{display: flex;
+    align-items: flex-start;
+}
+
+
+.logo1{
+    width:90px;
+    height: 15vh;
+    z-index: 1000;
+    border-radius: 20px;
+   
+}
+
+
+/* FOOTER SPACE */
+.footer-space {
+    height: 140px;
+}
+
+/* HAMBURGER MENU */
+.hamburger {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    width: 35px;
+    cursor: pointer;
+    z-index: 999;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 5px;
+    margin: 6px 0;
+    background: #1a2c3f;
+    border-radius: 5px;
+}
+
+/* SLIDING SIDE MENU */
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 220px;
+    height: 100vh;
+    background: #1a2c3f;
+    padding-top: 120px;
+    transition: 0.4s;
+    z-index: 998;
+}
+
+.side-menu.active {
+    left: 0;
+}
+
+.side-menu a {
+    display: block;
+    color: white;
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background: #2d4670;
+}
+/* MAIN NAVBAR */
+.main-nav {
+   position: fixed;
+    top: 30px;
+    left: 0;
+   width:100%;
+    height:10vh;
+    display: flex;
+   justify-content: space-around;
+  
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    font-family: 'Anton', sans-serif;
+    color: beige;
+
+   
+  
+}
+
+/* MENU LIST */
+.main-nav .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* ALL ITEMS ON RIGHT SIDE */
+    align-items: center;
+    gap: 35px;
+}
+
+/* EMPTY LI SPACES */
+.main-nav .menu li {
+    width: 60px;   /* gives equal spacing for empty li's */
+    height: 20px; 
+    
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+      
+  
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border: none;
+ 
+   background-color: transparent;
+    border-radius: 4px;
+    outline: none;
+     color:black;
+     
+}
+
+.search-box i {
+    cursor: pointer;
+}
+/* MAIN CONTENT */
+.shop-container {
+    padding: 40px 60px;
+}
+
+.category-title {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #0f1e2f;
+}
+
+/* GRID OF CARDS */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    padding-bottom: 50px;
+}
+
+/* CARD STYLE */
+.product-card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 35px rgba(0,0,0,0.15);
+}
+
+/* IMAGE PLACEHOLDER */
+.product-img {
+    width: 100%;
+    height: 240px;
+    background: #c2c7cc;
+    border-radius: 12px;
+    background-image: url('https://i.imgur.com/hU7Vm7P.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.product-card h3 {
+    margin-top: 12px;
+    color: #1a2c3f;
+    font-size: 1.1rem;
+}
+
+.product-card p {
+    margin-top: 4px;
+    font-size: 1rem;
+    color: #4c5b6b;
+}
+.SOC{display: flex;
+    align-items: flex-start;
+}
+
+
+.logo1{
+    width:90px;
+    height: 15vh;
+    z-index: 1000;
+    border-radius: 20px;
+   
+}
+.footer {
+    background: #fff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap; /* prevents overlap */
+}
+
+.footer-section h3 {
+    font-size: 16px;
+    color: #0d3b66;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    color: #555;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+/* Newsletter box */
+.newsletter-box {
+    display: flex;
+    margin: 10px 0;
+}
+
+.newsletter-box input {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-right: none;
+    width: 150px;
+}
+
+.newsletter-box button {
+    background: #0d3b66;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Social icons */
+.social-icons span {
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* TOP button */
+.top-btn {
+    margin: 25px auto;
+    width: 70px;
+    background: #0d3b66;
+    color: white;
+    padding: 8px 0;
+    text-align: center;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    border-top: 1px solid #ccc;
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.payments img {
+    width: 45px;
+    margin: 0 5px;
+}
+
+input::placeholder {
+   color: beige;
+}
+
